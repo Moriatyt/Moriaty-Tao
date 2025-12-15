@@ -1,0 +1,5 @@
+{
+  "name": "LumiClass - Classroom Lighting Manager",
+  "description": "A modern web-based upper computer software for managing classroom lighting systems. Features include classroom configuration, visual light control, status monitoring, and historical data logging.",
+  "requestFramePermissions": []
+}
